@@ -1,10 +1,10 @@
-# gta6master on larp 1.1.8
+# gta6master on larp 1.2.0
 
 [Français plus bas](#français)
 
-This fork of [oakboat/gta6master](https://github.com/oakboat/gta6master) adds one fix so the trainer does not crash the game under **larp 1.1.8**: native calls run under a fault guard, so a call that faults in game code is skipped and logged instead of killing the process. Everything else is upstream gta6master.
+This fork of [oakboat/gta6master](https://github.com/oakboat/gta6master) adds two fixes so the trainer does not crash the game under **larp 1.2.0**: native calls run under a fault guard, so a call that faults in game code is skipped and logged instead of killing the process, and **Clone player Ped** waits for the model with the same model-loaded check as vehicle spawning (the old check faulted). Everything else is upstream gta6master.
 
-Tested: about one hour of Story Mode on larp 1.1.8 with the Xbox build 1.0.2.1, 28 vehicle spawns, no crash. Not every feature has been tried.
+Tested: Story Mode on larp 1.2.0 (and earlier on 1.1.8) with the Xbox build 1.0.2.1: vehicle spawning and the other tried features work, no crash. Not every feature has been tried.
 
 No game files and no larp files are included. You need your own working larp setup.
 
@@ -25,9 +25,9 @@ Send the end of the log (path shown on the **Session** tab) and what you clicked
 
 ## Français
 
-Ce fork de [oakboat/gta6master](https://github.com/oakboat/gta6master) ajoute un correctif pour que le trainer ne fasse plus crasher le jeu sous **larp 1.1.8** : un appel au jeu qui plante est annulé et noté dans le log au lieu de fermer le jeu. Le reste est gta6master d'origine.
+Ce fork de [oakboat/gta6master](https://github.com/oakboat/gta6master) ajoute deux correctifs pour que le trainer ne fasse plus crasher le jeu sous **larp 1.2.0** : un appel au jeu qui plante est annulé et noté dans le log au lieu de fermer le jeu, et **cloner le Ped du joueur** attend le modèle avec la même vérification que le spawn de véhicules (l'ancienne plantait). Le reste est gta6master d'origine.
 
-Testé : environ 1 h en mode histoire sur larp 1.1.8 avec le build Xbox 1.0.2.1, 28 véhicules spawnés, aucun crash. Toutes les fonctions n'ont pas été essayées.
+Testé : mode histoire sur larp 1.2.0 (et avant sur 1.1.8) avec le build Xbox 1.0.2.1 : spawn de véhicules et autres fonctions essayées OK, aucun crash. Toutes les fonctions n'ont pas été essayées.
 
 Aucun fichier du jeu ni de larp n'est fourni : il faut ton propre larp qui marche.
 
